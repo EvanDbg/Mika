@@ -2,9 +2,7 @@ name: Mika Dev upstream sync and release
 run-name: Mika Dev upstream main · ${{ github.run_number }}
 
 on:
-  schedule:
-    # UTC，每两小时检查一次，避开整点；期间新增的上游提交合并为一次构建。
-    - cron: "17 */2 * * *"
+  # 自动跟进上游已停用；仅在明确需要时手动运行此工作流。
   workflow_dispatch:
 
 permissions:
